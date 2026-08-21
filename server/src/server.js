@@ -1,6 +1,7 @@
 import cors from 'cors';
 import express from 'express';
 import 'dotenv/config';
+import authRoutes from './routes/authRoutes.js';
 import careerRoutes from './routes/careerRoutes.js';
 import { verifyDatabaseConnection } from './config/database.js';
 
@@ -20,6 +21,7 @@ app.get('/api/health', async (_request, response) => {
 });
 
 app.use('/api', careerRoutes);
+app.use('/api/auth', authRoutes);
 
 app.use((error, _request, response, _next) => {
   console.error(error);
