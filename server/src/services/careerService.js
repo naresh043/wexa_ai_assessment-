@@ -78,7 +78,7 @@ export async function getRecommendations(personId) {
        WITH role, matchedSkills, collect(DISTINCT required.name) AS requiredSkills
        WITH role, matchedSkills, requiredSkills,
             [skill IN requiredSkills WHERE NOT skill IN matchedSkills] AS missingSkills
-       RETURN role { .id, .title, .summary, .level }, matchedSkills, missingSkills,
+       RETURN role { .id, .title, .summary, .level } AS role, matchedSkills, missingSkills,
               toFloat(size(matchedSkills)) / size(requiredSkills) AS matchScore
        ORDER BY matchScore DESC, size(missingSkills) ASC
        LIMIT 6`,
