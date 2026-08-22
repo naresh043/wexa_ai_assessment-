@@ -8,7 +8,7 @@ import { verifyDatabaseConnection } from './config/database.js';
 const app = express();
 const port = process.env.PORT || 5000;
 
-app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173' }));
+app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173' || 'https://wexa-assessment-api.onrender.com'}));
 app.use(express.json());
 
 app.get('/api/health', async (_request, response) => {
