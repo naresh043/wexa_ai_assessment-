@@ -4,9 +4,9 @@ A graph-backed web app that helps people figure out **how to get from the job th
 
 Built on **CognoDB** (openCypher over Bolt) for the assignment brief from Wexa AI.
 
-> 🔗 **Live demo:** `<add hosted URL here>`
-> 🎥 **Screen recording:** `<add link here>`
-> 📁 **Repo:** `<this repo>`
+> 🔗 **Live demo:** `https://wexaassessment.netlify.app/`
+> 🎥 **Screen recording:** `N/A`
+> 📁 **Repo:** `https://github.com/naresh043/wexa_ai_assessment-.git`
 
 ---
 
