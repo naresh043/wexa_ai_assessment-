@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const API_URL = import.meta.env.VITE_API_URL || 'https://wexa-assessment-api.onrender.com/';
+const API_URL = import.meta.env.VITE_API_URL || 'https://wexa-assessment-api.onrender.com/api';
 
 async function getJson(path) {
   const response = await fetch(`${API_URL}${path}`);
